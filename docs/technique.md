@@ -101,7 +101,7 @@ Les variables `NEXT_PUBLIC_*` sont intégrées au moment du build : redéployez 
 
 Coût de fonctionnement : toutes les pages sont statiques et servies depuis le CDN. Aucune fonction serveur n'est appelée en navigation normale, aucune base de données, aucun cron. Le plan gratuit de Vercel suffit pour démarrer.
 
-Avant la mise en ligne publique : complétez les champs signalés `[À compléter : …]` dans `/mentions-legales` et `/confidentialite` (éditeur, hébergeur, contact). Rien n'a été inventé.
+Mentions légales : rédigées pour un éditeur particulier non professionnel, dont l'identité n'est pas publiée (LCEN) ; hébergeur Vercel Inc. et e-mail de contact renseignés. Si le site devient une activité rémunérée (publicité, affiliation), l'identité complète de l'éditeur (nom, adresse, SIREN) devient obligatoire.
 
 ---
 
@@ -193,7 +193,7 @@ Navigation clavier complète, lien d'évitement, focus visible, libellés sur to
 ## Limites restantes
 
 - Les règles fiscales et sociales évoluent : les taux par défaut (cotisations micro-entreprise 2026, 11,31 %, 7 500 €, 220 h, frais de notaire) doivent être revus au moins une fois par an. Les modèles restent simplifiés (pas de barème progressif de l'impôt, pas de TVA, pas de PTZ, pas de fiscalité de l'épargne).
-- Les mentions légales et la politique de confidentialité contiennent des champs à compléter par l'éditeur.
+- Les mentions légales supposent un éditeur particulier non professionnel. À revoir dès que la monétisation est activée.
 - Pas de bandeau de consentement tant que GA4 n'est pas configuré (aucun traceur n'est alors déposé). Si d'autres outils sont ajoutés, il faudra étendre le gestionnaire de consentement.
 - Les scores Lighthouse ont été mesurés en local sur un serveur `next start` ; ils sont à confirmer sur le domaine de production (CDN, compression, latence réelle).
 - La page 404 des slugs inconnus est servie par Next.js ; aucune redirection n'est prévue pour d'éventuels anciens liens.

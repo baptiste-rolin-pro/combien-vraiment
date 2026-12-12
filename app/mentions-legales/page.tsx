@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Container, PageIntro } from "@/components/page-intro";
-import { Prose, ToFill } from "@/components/prose";
+import { Prose } from "@/components/prose";
 
 export const metadata: Metadata = {
   title: "Mentions légales",
@@ -20,35 +20,20 @@ export default function LegalPage() {
       <div className="mt-10">
         <Prose>
           <p>
-            Conformément aux articles 6-III et 19 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans
-            l&apos;économie numérique, les informations suivantes sont portées à la connaissance des utilisateurs du site.
+            Conformément à la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l&apos;économie numérique (LCEN),
+            les informations suivantes sont portées à la connaissance des utilisateurs du site.
           </p>
 
           <h2>Éditeur du site</h2>
-          <ul>
-            <li>
-              Nom ou raison sociale : <ToFill>nom de la personne ou de la société</ToFill>
-            </li>
-            <li>
-              Forme juridique et capital social : <ToFill>par exemple SAS au capital de … €, ou entrepreneur individuel</ToFill>
-            </li>
-            <li>
-              Adresse : <ToFill>adresse postale complète</ToFill>
-            </li>
-            <li>
-              Immatriculation : <ToFill>numéro SIREN / RCS, ou mention « non immatriculé » le cas échéant</ToFill>
-            </li>
-            <li>
-              Numéro de TVA intracommunautaire : <ToFill>si applicable</ToFill>
-            </li>
-            <li>
-              Adresse électronique de contact :{" "}
-              <a href="mailto:baptiste.rolin.pro@gmail.com">baptiste.rolin.pro@gmail.com</a>
-            </li>
-            <li>
-              Directeur ou directrice de la publication : <ToFill>nom</ToFill>
-            </li>
-          </ul>
+          <p>
+            Ce site est édité par un particulier, à titre non professionnel. Comme le permet la loi pour la confiance dans
+            l&apos;économie numérique, l&apos;éditeur a choisi de ne pas rendre publics ses nom et adresse. Il est
+            identifié auprès de l&apos;hébergeur indiqué ci-dessous, qui peut transmettre ces éléments à l&apos;autorité
+            judiciaire sur demande.
+          </p>
+          <p>
+            Contact : <a href="mailto:baptiste.rolin.pro@gmail.com">baptiste.rolin.pro@gmail.com</a>
+          </p>
 
           <h2>Hébergement</h2>
           <p>

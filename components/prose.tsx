@@ -8,10 +8,3 @@ export function Prose({ children }: { children: ReactNode }) {
     </div>
   );
 }
-
-/** Champ à compléter par l'éditeur du site (mentions légales). */
-export function ToFill({ children }: { children: ReactNode }) {
-  return (
-    <mark className="rounded bg-warning-soft px-1.5 py-0.5 font-medium text-warning-text">[À compléter : {children}]</mark>
-  );
-}

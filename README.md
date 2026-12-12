@@ -59,9 +59,10 @@ pour répondre aux questions d'argent du quotidien.
 
 Le plan gratuit de Vercel suffit : toutes les pages sont statiques, sans base de données.
 
-> [!IMPORTANT]
-> Avant d'ouvrir le site au public, complétez les champs `[À compléter : …]`
-> des pages **Mentions légales** et **Confidentialité** (éditeur, hébergeur, contact).
+> [!NOTE]
+> Les mentions légales sont rédigées pour un site édité par un particulier, à titre non
+> professionnel (identité non publiée, comme le permet la LCEN). Si vous activez la publicité
+> ou l'affiliation, ajoutez l'identité complète de l'éditeur dans `app/mentions-legales/page.tsx`.
 
 ## 💻 Le lancer sur votre ordinateur
 
