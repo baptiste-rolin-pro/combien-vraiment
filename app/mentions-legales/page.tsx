@@ -42,7 +42,8 @@ export default function LegalPage() {
               Numéro de TVA intracommunautaire : <ToFill>si applicable</ToFill>
             </li>
             <li>
-              Adresse électronique de contact : <ToFill>adresse e-mail</ToFill>
+              Adresse électronique de contact :{" "}
+              <a href="mailto:baptiste.rolin.pro@gmail.com">baptiste.rolin.pro@gmail.com</a>
             </li>
             <li>
               Directeur ou directrice de la publication : <ToFill>nom</ToFill>
@@ -51,8 +52,8 @@ export default function LegalPage() {
 
           <h2>Hébergement</h2>
           <p>
-            Hébergeur : <ToFill>nom, adresse et téléphone de l&apos;hébergeur, par exemple Vercel Inc. si le site est déployé
-            sur Vercel</ToFill>
+            Le site est hébergé par Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis. Site web :{" "}
+            <a href="https://vercel.com" rel="noopener">vercel.com</a>.
           </p>
 
           <h2>Propriété intellectuelle</h2>

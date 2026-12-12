@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { ClearLocalData } from "@/components/clear-local-data";
 import { Container, PageIntro } from "@/components/page-intro";
-import { Prose, ToFill } from "@/components/prose";
+import { Prose } from "@/components/prose";
 import { formatLongDate } from "@/lib/utils/format";
 import { siteConfig } from "@/lib/site";
 
@@ -62,14 +62,15 @@ export default function PrivacyPage() {
           <p>
             Comme tout site web, l&apos;hébergeur peut conserver des journaux techniques (adresse IP, date, page demandée)
             pour assurer la sécurité et le bon fonctionnement du service. Ces journaux ne contiennent aucune donnée saisie
-            dans les simulateurs. Hébergeur : <ToFill>nom de l&apos;hébergeur et durée de conservation des journaux</ToFill>.
+            dans les simulateurs. Le site est hébergé par Vercel Inc. (États-Unis), qui conserve ces journaux selon sa propre{" "}
+            <a href="https://vercel.com/legal/privacy-notice" rel="noopener">politique de confidentialité</a>.
           </p>
 
           <h2>Vos droits</h2>
           <p>
             Conformément au règlement général sur la protection des données (RGPD), vous disposez de droits d&apos;accès,
             de rectification, d&apos;effacement et d&apos;opposition. Pour les exercer, contactez :{" "}
-            <ToFill>adresse e-mail du responsable de traitement</ToFill>. Vous pouvez également introduire une réclamation
+            <a href="mailto:baptiste.rolin.pro@gmail.com">baptiste.rolin.pro@gmail.com</a>. Vous pouvez également introduire une réclamation
             auprès de la CNIL (cnil.fr).
           </p>
 
