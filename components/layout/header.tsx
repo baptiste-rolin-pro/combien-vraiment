@@ -85,25 +85,50 @@ export function Header() {
               <Popover.Content
                 align="start"
                 sideOffset={8}
-                className="z-50 w-[420px] rounded-xl border border-border bg-card p-2 shadow-xl shadow-slate-900/5"
+                collisionPadding={16}
+                className="z-50 w-[min(calc(100vw-2rem),880px)] rounded-xl border border-border bg-card p-3 shadow-xl shadow-slate-900/5"
               >
-                <ul className="grid grid-cols-2 gap-1">
-                  {categories.map((c) => (
-                    <li key={c.slug}>
+                <div className="flex items-baseline justify-between px-2.5 pb-2">
+                  <p className="text-xs font-medium text-muted-foreground">Simulateurs</p>
+                  <Link
+                    href="/simulateurs"
+                    className="text-xs font-medium text-primary-text underline-offset-4 hover:underline"
+                    onClick={() => setCatOpen(false)}
+                  >
+                    Voir tous les simulateurs
+                  </Link>
+                </div>
+                <ul className="grid grid-cols-2 gap-1 lg:grid-cols-4">
+                  {simulators.map((s) => (
+                    <li key={s.slug}>
                       <Link
-                        href={`/categories/${c.slug}`}
-                        className="flex gap-3 rounded-lg p-2.5 transition-colors hover:bg-muted"
+                        href={`/simulateurs/${s.slug}`}
+                        className="flex h-full gap-3 rounded-lg p-2.5 transition-colors hover:bg-muted"
                         onClick={() => setCatOpen(false)}
                       >
-                        <Icon name={c.icon} className="mt-0.5 size-4 shrink-0 text-primary-text" />
+                        <Icon name={s.icon} className="mt-0.5 size-4 shrink-0 text-primary-text" />
                         <span>
-                          <span className="block text-sm font-medium text-foreground">{c.name}</span>
-                          <span className="mt-0.5 block text-xs leading-snug text-muted-foreground">{c.description}</span>
+                          <span className="block text-sm font-medium text-foreground">{s.shortTitle}</span>
+                          <span className="mt-0.5 block text-xs leading-snug text-muted-foreground">{s.description}</span>
                         </span>
                       </Link>
                     </li>
                   ))}
                 </ul>
+                <div className="mt-3 flex flex-wrap items-center gap-1 border-t border-border px-2.5 pt-3">
+                  <span className="mr-1 text-xs font-medium text-muted-foreground">Catégories</span>
+                  {categories.map((c) => (
+                    <Link
+                      key={c.slug}
+                      href={`/categories/${c.slug}`}
+                      className="inline-flex items-center gap-1 rounded-full border border-border px-2 py-1 text-xs text-foreground transition-colors hover:bg-muted"
+                      onClick={() => setCatOpen(false)}
+                    >
+                      <Icon name={c.icon} className="size-3.5 text-primary-text" />
+                      {c.name}
+                    </Link>
+                  ))}
+                </div>
               </Popover.Content>
             </Popover.Portal>
           </Popover.Root>
