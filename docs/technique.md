@@ -32,7 +32,7 @@ Pages : accueil, catalogue `/simulateurs`, six catégories `/categories/*`, `/a-
 | Lucide React | 1.x | Icônes |
 | Recharts | 3.x | Graphiques, chargés à la demande |
 | Motion | 15.x | Une seule animation (ticket du hero), `LazyMotion` |
-| next-themes | 0.4 | Mode clair / sombre / système |
+| next-themes | 0.4 | Thème clair par défaut, mode sombre au choix (mémorisé) |
 | geist | 1.10 | Polices Geist Sans et Geist Mono, auto-hébergées |
 | Vitest | 5.1 | Tests unitaires |
 | playwright-core | 1.63 | Tests fonctionnels de bout en bout (utilise un Chrome installé) |
